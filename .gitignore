@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+.android/
+.export/
+.import/
+
+# C# / Mono / Build related
+mono/
+data_*/
+*.translation
+*.import
+*.tmp
+*.log
+bin/
+obj/
