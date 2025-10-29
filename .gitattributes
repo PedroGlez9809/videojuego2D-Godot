@@ -1,2 +1,28 @@
-# Normalize EOL for all files that Git considers text files.
+# Normalizar finales de línea
 * text=auto eol=lf
+
+# Scripts y archivos de texto
+*.cs     text diff=csharp
+*.gd     text
+*.tscn   text
+*.tres   text
+*.cfg    text
+*.json   text
+*.md     text
+*.yml    text
+*.yaml   text
+
+# Archivos binarios
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.ogg    binary
+*.wav    binary
+*.mp3    binary
+*.import binary
+*.exe    binary
+*.dll    binary
+
+# Ignorar diferencias en estos archivos
+*.import -diff
+.godot/  -diff
